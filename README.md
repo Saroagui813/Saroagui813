@@ -23,7 +23,7 @@
 
 ---
 
-## 🧑‍💻 Sobre mí
+## 📋 En resumen
 
 <table align="center">
   <tr><td>🎓 <b>Formación</b></td><td>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)<br>Grado Medio en Sistemas Microinformáticos y Redes (SMR)</td></tr>
@@ -56,6 +56,18 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Saroagui813&locale=es&hide_border=true&background=0D1117&ring=C9A227&fire=8B949E&currStreakNum=C9A227&currStreakLabel=8B949E&sideNums=C9A227&sideLabels=8B949E&dates=8A8A8A&stroke=3A3A3A" />
 </p>
+
+---
+
+<h2 align="center">Sobre mí</h2>
+
+<p align="center">Soy de <b>Almería</b> y estudio <b>DAM</b>. Apasionado por el aprendizaje continuo y la mejora constante en el desarrollo de software. Busco siempre nuevos retos que me permitan aportar valor y crecer profesionalmente cada día.</p>
+
+<p align="center">Hoy tengo apps fullstack con Cloudflare, Vercel y Supabase: finanzas personales, cartas QR para la hostelería y análisis de fútbol. Me gusta llevar mis ideas a producción.</p>
+
+<p align="center">Desarrollador Fullstack orientado al crecimiento continuo y a la ejecución de producto. Experiencia demostrable llevando aplicaciones reales a producción (finanzas, hostelería, analítica deportiva) con arquitecturas modernas basadas en Vercel, Cloudflare y Supabase.</p>
+
+<p align="center">En <b>2027</b> busco prácticas <b>Erasmus+</b>. Quiero aprender en otro entorno, aportar lo que ya sé y volver con más criterio.</p>
 
 <!-- ================= PIE ================= -->
 <p align="center">
