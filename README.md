@@ -1,12 +1,12 @@
 <!-- ================= BANNER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,50:00F0FF,100:1F51FF&height=220&section=header&text=Samuel&fontSize=70&fontColor=0D1117&animation=fadeIn&fontAlignY=38&desc=Backend%20%E2%80%A2%20FinTech%20%E2%80%A2%20Blockchain&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,50:00F0FF,100:1F51FF&height=220&section=header&text=Samuel&fontSize=70&fontColor=0D1117&animation=fadeIn&fontAlignY=38&desc=Backend%20%E2%80%A2%20FinTech%20%E2%80%A2%20Blockchain%20%E2%80%A2%20Ciberseguridad&descAlignY=58&descSize=20" width="100%" />
 </p>
 
 <!-- ================= TEXTO ANIMADO ================= -->
 <p align="center">
   <a href="https://github.com/Saroagui813">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hola%2C+soy+Samuel;%F0%9F%8E%93+Estudiante+de+DAM;%E2%9A%99%EF%B8%8F+Futuro+desarrollador+Backend;%F0%9F%92%B8+Interesado+en+FinTech;%F0%9F%94%97+Explorando+Blockchain" alt="Texto animado" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hola%2C+soy+Samuel;%F0%9F%8E%93+Estudiante+de+DAM;%E2%9A%99%EF%B8%8F+Futuro+desarrollador+Backend;%F0%9F%92%B8+Interesado+en+FinTech;%F0%9F%94%97+Explorando+Blockchain;%F0%9F%9B%A1%EF%B8%8F+Apasionado+por+la+Ciberseguridad" alt="Texto animado" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 <table align="center">
   <tr><td>🎓 <b>Estudios</b></td><td>Desarrollo de Aplicaciones Multiplataforma (DAM)</td></tr>
   <tr><td>⚙️ <b>Objetivo</b></td><td>Desarrollador Backend: APIs, bases de datos y la lógica que hace funcionar todo por detrás</td></tr>
-  <tr><td>💸 <b>Intereses</b></td><td>FinTech · Blockchain · Sistemas escalables</td></tr>
+  <tr><td>💸 <b>Intereses</b></td><td>FinTech · Blockchain · Ciberseguridad · Sistemas escalables</td></tr>
   <tr><td>🚀 <b>Aprendiendo</b></td><td>Cada día algo nuevo</td></tr>
   <tr><td>📫 <b>Contacto</b></td><td>saroagui8132006@gmail.com</td></tr>
 </table>
@@ -59,7 +59,7 @@
 
 <!-- ================= PIE ================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8A8A8A&center=true&vCenter=true&width=700&lines=Desarrollando+soluciones+backend+seguras%2C+escalables+y+eficientes;Gracias+por+visitar+mi+perfil+%F0%9F%92%9A" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8A8A8A&center=true&vCenter=true&width=700&lines=Desarrollando+soluciones+backend+seguras%2C+escalables+y+eficientes;Seguridad+desde+el+dise%C3%B1o%2C+no+como+a%C3%B1adido;Gracias+por+visitar+mi+perfil+%F0%9F%92%9A" />
 </p>
 
 <p align="center">
