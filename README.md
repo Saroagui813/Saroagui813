@@ -13,10 +13,10 @@
 <!-- ================= CONTACTO + VISITAS ================= -->
 <p align="center">
   <a href="https://www.linkedin.com/in/samuel-romero-aguilera-71ab47366">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=0D1117&color=0D1117" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:saroagui8132006@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0D1117&color=0D1117" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Saroagui813&label=VISITAS&color=39FF14&style=for-the-badge" />
 </p>
