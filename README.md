@@ -6,7 +6,7 @@
 <!-- ================= TEXTO ANIMADO ================= -->
 <p align="center">
   <a href="https://github.com/Saroagui813">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hola%2C+soy+Samuel;%F0%9F%8E%93+Estudiante+de+DAM;%E2%9A%99%EF%B8%8F+Futuro+desarrollador+Backend;%F0%9F%92%B8+Interesado+en+FinTech;%F0%9F%94%97+Explorando+Blockchain;%F0%9F%9B%A1%EF%B8%8F+Apasionado+por+la+Ciberseguridad" alt="Texto animado" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hola%2C+soy+Samuel;%F0%9F%8E%93+Estudiante+de+DAM;%F0%9F%96%A5%EF%B8%8F+T%C3%A9cnico+en+SMR+(Sistemas+y+Redes);%E2%9A%99%EF%B8%8F+Futuro+desarrollador+Backend;%F0%9F%92%B8+Interesado+en+FinTech;%F0%9F%94%97+Explorando+Blockchain;%F0%9F%9B%A1%EF%B8%8F+Apasionado+por+la+Ciberseguridad" alt="Texto animado" />
   </a>
 </p>
 
@@ -26,7 +26,8 @@
 ## 🧑‍💻 Sobre mí
 
 <table align="center">
-  <tr><td>🎓 <b>Estudios</b></td><td>Desarrollo de Aplicaciones Multiplataforma (DAM)</td></tr>
+  <tr><td>🎓 <b>Estudios</b></td><td>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — en curso</td></tr>
+  <tr><td>📜 <b>Titulación</b></td><td>Técnico en Sistemas Microinformáticos y Redes (SMR)</td></tr>
   <tr><td>⚙️ <b>Objetivo</b></td><td>Desarrollador Backend: APIs, bases de datos y la lógica que hace funcionar todo por detrás</td></tr>
   <tr><td>💸 <b>Intereses</b></td><td>FinTech · Blockchain · Ciberseguridad · Sistemas escalables</td></tr>
   <tr><td>🚀 <b>Aprendiendo</b></td><td>Cada día algo nuevo</td></tr>
@@ -64,4 +65,3 @@
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F51FF,50:00F0FF,100:39FF14&height=120&section=footer" width="100%" />
-</p>
