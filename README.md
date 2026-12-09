@@ -61,13 +61,11 @@
 
 <h2 align="center">Sobre mí</h2>
 
-<p align="center">Soy de <b>Almería</b> y estudio <b>DAM</b>. Apasionado por el aprendizaje continuo y la mejora constante en el desarrollo de software. Busco siempre nuevos retos que me permitan aportar valor y crecer profesionalmente cada día.</p>
+<p align="center">Soy de <b>Almería</b>, técnico en <b>Sistemas Microinformáticos y Redes (SMR)</b> y estudiante de <b>Desarrollo de Aplicaciones Multiplataforma (DAM)</b>. Mi formación une la parte de sistemas y redes con la de programación, lo que me da una visión completa de cómo funciona el software: desde el servidor hasta el código.</p>
 
-<p align="center">Hoy tengo apps fullstack con Cloudflare, Vercel y Supabase: finanzas personales, cartas QR para la hostelería y análisis de fútbol. Me gusta llevar mis ideas a producción.</p>
+<p align="center">Me gustaría trabajar como <b>desarrollador backend</b>, diseñando APIs, bases de datos y servicios robustos, seguros y escalables. Me atraen especialmente el sector <b>FinTech</b>, la tecnología <b>Blockchain</b> y la <b>ciberseguridad</b>, ámbitos donde la fiabilidad y la seguridad de los sistemas son lo más importante.</p>
 
-<p align="center">Desarrollador Fullstack orientado al crecimiento continuo y a la ejecución de producto. Experiencia demostrable llevando aplicaciones reales a producción (finanzas, hostelería, analítica deportiva) con arquitecturas modernas basadas en Vercel, Cloudflare y Supabase.</p>
-
-<p align="center">En <b>2027</b> busco prácticas <b>Erasmus+</b>. Quiero aprender en otro entorno, aportar lo que ya sé y volver con más criterio.</p>
+<p align="center">Trabajo con <b>Java</b>, <b>Python</b> y <b>Kotlin</b>, y sigo ampliando mis conocimientos cada día. Busco oportunidades para aprender junto a equipos con experiencia, aportar lo que sé y crecer profesionalmente.</p>
 
 <!-- ================= PIE ================= -->
 <p align="center">
