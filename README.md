@@ -26,8 +26,7 @@
 ## 🧑‍💻 Sobre mí
 
 <table align="center">
-  <tr><td>🎓 <b>Estudios</b></td><td>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — en curso</td></tr>
-  <tr><td>📜 <b>Titulación</b></td><td>Técnico en Sistemas Microinformáticos y Redes (SMR)</td></tr>
+  <tr><td>🎓 <b>Formación</b></td><td>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)<br>Grado Medio en Sistemas Microinformáticos y Redes (SMR)</td></tr>
   <tr><td>⚙️ <b>Objetivo</b></td><td>Desarrollador Backend: APIs, bases de datos y la lógica que hace funcionar todo por detrás</td></tr>
   <tr><td>💸 <b>Intereses</b></td><td>FinTech · Blockchain · Ciberseguridad · Sistemas escalables</td></tr>
   <tr><td>🚀 <b>Aprendiendo</b></td><td>Cada día algo nuevo</td></tr>
